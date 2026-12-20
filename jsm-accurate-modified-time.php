@@ -41,7 +41,7 @@ if ( ! class_exists( 'JsmAmt' ) ) {
 			add_filter( 'the_content', array( $this, 'the_content' ), PHP_INT_MAX, 1 );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 
